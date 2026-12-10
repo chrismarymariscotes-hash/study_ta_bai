@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "740697420002",
+    "project_id": "iptfinals-82ed1",
+    "storage_bucket": "iptfinals-82ed1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:740697420002:android:0932923ba1a5a74c6c6ebb",
+        "android_client_info": {
+          "package_name": "com.example.iptfinal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAL8csryoqUQG9ckE7IRhBTvd4lwaxCWwQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

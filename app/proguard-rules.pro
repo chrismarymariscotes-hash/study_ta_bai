@@ -1,0 +1,6 @@
+-keepclassmembers class com.example.iptfinal.model.** { *; }
+-keep class com.google.firebase.** { *; }
+-keep class com.google.android.gms.** { *; }
+-keepattributes *Annotation*
+-keepattributes Signature
+-keepattributes Exceptions
